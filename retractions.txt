@@ -1,1 +1,2 @@
 # One retracted commit SHA per line, optional note after a space
+9961c524d2f71cd8acf493b219c5be14fa0c9144 demo version A retracted by piotr (trial)
