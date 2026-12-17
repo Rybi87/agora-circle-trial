@@ -1,0 +1,2 @@
+# Allowed signers: <name> <ssh public key>
+piotr ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAINHrRN4wS3esXG2TErkgDGqhE0swhPCcmkibJPrRrAby piotr-trial
